@@ -1,0 +1,73 @@
+.boy {
+    background-image: url("parallax.png");
+    background-size: cover;
+    background-position: center;
+    height: 700px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  .girl{
+    font-size: 60px;
+    font-weight: bold;
+    text-align: center;
+  padding-top: 110px;
+    color: rgb(255, 255, 255);
+  }
+  /* -------------------- 2 nd part --------------- 
+  
+  */
+
+  .custom-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .custom-list li {
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+    padding: 10px 0;
+    border-bottom: 1px solid #ccc;
+    transition: color 0.3s ease;
+  }
+  
+  .custom-list li:hover {
+    color: purple;
+    cursor: pointer;
+  }
+ 
+  
+  /* ---------------------- 3rd part----------------  */
+  .for{
+    font-size: 48px;
+    text-align: center;
+    font-weight: bold;
+    color: black;
+  }
+
+
+
+
+
+
+
+
+
+
+
+  /* -------------- vision mission------------------  */
+
+  .go {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.137);
+    height: fit-content;
+  }
+  .go li:hover {
+    color: purple;
+    cursor: pointer;
+  }
+  

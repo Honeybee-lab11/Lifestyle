@@ -1,0 +1,43 @@
+ .custom-link {
+          color: #000 !important;
+          font-weight: 500;
+        }
+      
+        /* Hover effect to gold */
+        .custom-link:hover {
+          color: #FFD700 !important;
+        }
+
+        .goat{
+            width: 100%;
+            height: fit-content;
+            background-color: blue;
+            color: white;
+        }
+        .food{
+            padding-top: 50px;
+            text-align: center;
+            color: white;
+            font-size: 34px;
+            padding-bottom: 60px;
+        }
+.feed{
+    text-align: center;
+    color: white;
+    font-size: 80px;
+    font-weight: bold;
+    line-height: 1.2;
+    padding-bottom: 70px;
+}
+.zoo{
+    text-align: center;
+    padding-bottom: 30px;
+    font-size: 28px;
+
+}
+.see{
+    text-align: center;
+    padding-bottom: 90px;
+    font-size:28px ;
+    font-weight: bold;
+}

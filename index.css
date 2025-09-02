@@ -1,0 +1,174 @@
+body{
+  overflow-x: hidden;
+}
+.pic {
+  background-image: url("bg.png");
+  background-size: cover;   /* makes image fill the box */
+  background-position: center; /* centers the image */
+  height: 700px;
+  width: 100%;
+}
+.pen{
+  font-size: 66px;
+  font-weight: bold;
+  text-align: center;
+padding-top: 220px;
+  color: white;
+
+}
+/* --------------background-------------------- */
+
+
+
+  /* Shared section styles */
+  .run, .bell, .phone {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    color: white;
+  }
+
+  .run {
+    background-color: rgba(0, 128, 0, 0.692);
+  }
+
+  .bell {
+    background-color: orange;
+  }
+
+  .phone {
+    background-color: brown;
+  }
+
+  /* Link style */
+  .fell {
+
+    color: black!important;   /* override Bootstrap */
+    font-weight: bold;
+    transition: all 0.3s ease;
+    padding-bottom: 2px;
+  }
+
+  .fell:hover {
+    color: black !important;   /* ensure hover works */
+    border-bottom: 2px solid black;
+    cursor: pointer;
+  }
+
+  /* --------------------carousel----------------------- */
+  .add {
+    background-image: url("church.png");
+    background-size: cover;
+    background-position: center;
+    height: 700px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .so {
+    background-color: white;
+    color: black;
+    font-size: 44px;
+    padding: 4px 8px;
+    display: inline-block;
+    border-radius: 8px;
+  }
+  
+  .we a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .we a:hover {
+    text-decoration: underline;
+    color: #ffcc00;
+    cursor: pointer;
+  }
+
+  /* ----------------2 nd bg ------------------ */
+  
+  .cry {
+    background-image: url("fine.png");
+    background-size: cover;
+    background-position: center;
+    height: 700px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .so {
+    background-color: white;
+    color: black;
+    font-size: 44px;
+    padding: 4px 8px;
+    display: inline-block;
+    border-radius: 8px;
+  }
+  
+  .we a {
+    color: purple;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .we a:hover {
+    text-decoration: underline;
+    color: #ffcc00;
+    cursor: pointer;
+  }
+
+  /* ----------------------- 3 rd ----------------------- */
+
+  
+/* <!-- ----------------------- text and pic-------------------------------- -- */
+
+
+.parallax {
+  /* The image used */
+  background-image: url("parallax.png");
+
+  /* Set a specific height */
+  min-height: 500px; 
+
+  /* Create the parallax scrolling effect */
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.mop{
+  width: 50%;
+  height: fit-content;
+  color: black;
+  background-color: white;
+  text-align: center;
+}
+
+/* ---------------------------- bg text   --------------------  */
+.text {
+  background-image: url("Text\ Over\ Image.png");
+  background-size: cover;
+  background-position: center;
+  height: 700px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.ren{
+ background-color: white;
+ font-size: 41px;
+ color: black;
+ font-weight: bold;
+ text-align: center;
+}

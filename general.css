@@ -1,0 +1,67 @@
+body {
+    font-family: 'Lisu Bosa';font-size: 22px;
+    overflow-x: hidden;
+    
+}
+.nav-link {
+    font-size: 19px;
+    color: white;
+  }
+  .nav-link:hover{
+    color: #ffd700;
+  }
+  
+.my-nav-link:hover {
+    color: blue;
+  }
+
+  /* --------------------------nav ------------------ */
+
+ 
+.Fotter {
+  background: blue;
+  color: white;
+  font-size: 20px;
+  height:fit-content;
+}
+.sobu{
+  padding-top: 80px;
+  color: white;
+}
+.rob{
+  background-color: black;
+ 
+  font-size: 17px;
+}
+/* Footer links */
+.footer-link {
+  color: white !important;
+  text-decoration: none;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 2px;
+}
+
+.footer-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #ffd700;
+  transition: width 0.3s ease;
+}
+
+.footer-link:hover::after {
+  width: 100%;
+}
+
+/* Social icons hover */
+.social-icon {
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+.social-icon:hover {
+  transform: scale(1.2);
+  filter: brightness(1.3);
+}

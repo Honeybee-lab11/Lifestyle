@@ -1,0 +1,69 @@
+.ram {
+    width: 100%;
+    background-color: brown;
+    padding: 40px 60px;
+    color: white;
+    text-align: left;
+  }
+  
+  .ram-logo {
+    width: 120px;
+    margin-bottom: 20px;
+  }
+  
+  .ram-title {
+    font-weight: bold;
+    font-size: 47px;
+    margin-bottom: 20px;
+  }
+  
+  .ram-title .highlight {
+    color: #ffd700; /* gold */
+  }
+  
+  .ram-text {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    max-width: 900px;
+  }
+  
+  .ram-location {
+    font-size: 20px;
+    margin-top: 10px;
+  }
+  
+  .ram-location .country {
+    color: #00ff00; /* green */
+    font-weight: bold;
+  }
+  
+  /* ✅ Responsive adjustments */
+  @media (max-width: 768px) {
+    .ram {
+      padding: 20px;
+      text-align: center;
+    }
+  
+    .ram-title {
+      font-size: 32px;
+    }
+  
+    .ram-text {
+      font-size: 16px;
+    }
+  
+    .ram-logo {
+      margin: 0 auto 20px;
+      display: block;
+    }
+  }
+  
+.brand-img {
+    cursor: pointer;     
+    transition: transform 0.2s ease-in-out;
+  }
+
+  .brand-img:hover {
+    transform: scale(1.05); 
+  }
